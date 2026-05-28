@@ -1,0 +1,139 @@
+.header {
+  padding: 1rem;
+  border-bottom: 1px solid var(--mid-gold);
+  background: var(--white);
+}
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title {
+  margin-bottom: 0;
+  padding: 0;
+  font-family: var(--main-font);
+  margin-bottom: 0.5rem;
+}
+.date {
+  font-family: var(--content-font);
+  font-size: 0.8rem;
+
+  color: var(--dim-grey);
+}
+.btn {
+  padding: 0.5rem 1rem;
+  background: var(--main-color);
+  border-radius: 5px;
+  border: none;
+  color: var(--mid-gold);
+}
+.statistics {
+  display: grid;
+  background: var(--white);
+  grid-template-columns: repeat(4, minmax(250px, 300px));
+  padding: 1rem 1.5rem;
+  gap: 1rem;
+}
+.statCard {
+  border: 1px solid var(--deep-creme);
+  border-radius: 10px;
+  padding: 1rem;
+  background: var(--creme);
+  .statTitle {
+    font-family: var(--content-font);
+    color: var(--main-color);
+    text-align: left;
+    font-size: 0.7rem;
+  }
+  .statValue {
+    font-family: var(--main-font);
+    text-align: left;
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    color: var(--main-color);
+  }
+  .info {
+    font-family: var(--content-font);
+    color: var(--dim-grey);
+    font-size: 0.8rem;
+  }
+}
+.statCard:last-of-type {
+  .statValue,
+  .info {
+    color: rgb(127, 3, 3);
+  }
+}
+
+/* Section for rendez-vous and last transaction*/
+.others {
+  background: var(--creme);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+}
+.tableContainer {
+  border: 1px solid var(--deep-creme);
+  background: var(--white);
+  border-radius: 10px;
+  min-height: 350px;
+  min-width: 500px;
+}
+.tableHeader {
+  padding: 1rem;
+  border-bottom: 1px solid var(--deep-creme);
+  h3{
+    font-family: var(--main-font);
+  }
+}
+table {
+    border-collapse: collapse;
+  td {
+    padding: 0.5rem 2rem;
+    width: fit-content;
+    font-family: var(--content-font);
+    border-bottom: 1px solid var(--deep-creme);
+  }
+}
+thead tr td{
+    font-size: .7rem;
+    color: var(--main-color);
+
+}
+tbody tr td:last-of-type{
+    color: rgb(21, 87, 21);
+    font-weight: 900;
+}
+.rendezVous{
+    display: flex;
+    justify-content: space-between;
+    background: var(--creme);
+    align-items: center;
+    gap: 1rem;
+    margin: .5rem;
+    padding: 1rem;
+    border-radius: 10px;
+    .hour{
+        font-family: var(--content-font);
+        font-weight: 700;
+    }
+    .infoClient{
+        width: 70%;
+        .name{
+            color: #000;
+        }
+    }
+    p{
+        margin: 0;
+        text-align: left;
+    }
+
+    .status{
+        width: fit-content;
+         font-family: var(--content-font);
+         font-size: .7rem;
+    }
+}

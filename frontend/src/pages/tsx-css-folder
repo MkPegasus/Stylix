@@ -1,0 +1,14 @@
+i#!/bin/bash
+if [ $# -eq 0 ]; then
+echo "Usage : $0 <Dossier 1> <Dosssier 2> ..."
+exit 1
+fi
+for name in "$@"; do
+mkdir "$name"
+touch "$name/$name.tsx" "$name/$name.module.css"
+ 
+done
+echo "Creation completed"
+f [ $# -eq 0 ] then
+	echo "Fill the folders name to create"
+

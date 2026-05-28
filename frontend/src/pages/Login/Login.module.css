@@ -1,0 +1,75 @@
+p {
+  color: var(--dim-grey);
+  margin-bottom: 1.5rem;
+  font-size: 0.8rem;
+  text-align: center;
+
+}
+label {
+  color: var(--secondary-color);
+  margin-bottom: 0.5rem;
+}
+input {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--deep-creme);
+  background: var(--creme);
+  margin-bottom: 1rem;
+}
+.form {
+  min-width: 420px;
+  background: var(--white);
+  padding: 4rem;
+  border-radius: 15px;
+
+  .header {
+    text-align: center;
+    h1 {
+      margin-bottom: 0.5rem;
+      color: var(--main-color);
+    }
+    p{
+        letter-spacing: 0.2rem;
+    }
+  }
+}
+
+form .flex {
+  width: 100%;
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  .btn {
+    display: block;
+    width: 50%;
+    padding: 0.8rem 1rem;
+    border-radius: 9px;
+    border: none;
+    background: transparent;
+    color: var(--secondary-color);
+    border: 1px solid var(--deep-creme);
+    transition: .3s;
+  }
+  .active {
+    background: var(--main-color);
+    color: var(--gold);
+  }
+}
+.hint{
+  text-align: left;
+  margin: 0;
+}
+.submitBtn {
+  padding: 0.9rem;
+  width: 100%;
+  background: var(--gold);
+  border-radius: 10px;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--white);
+  font-family: var(--main-font);
+  font-weight: 900;
+  margin-bottom: .5rem;
+}

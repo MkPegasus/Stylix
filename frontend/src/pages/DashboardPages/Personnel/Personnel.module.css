@@ -1,0 +1,16 @@
+.header {
+  padding: 1rem;
+  border-bottom: 1px solid var(--mid-gold);
+  background: var(--white);
+}
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.title {
+  margin-bottom: 0;
+  padding: 0;
+  font-family: var(--main-font);
+  margin-bottom: 0.5rem;
+}

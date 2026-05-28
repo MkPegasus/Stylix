@@ -1,0 +1,71 @@
+/* GLOBAL STYLES */
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("./fonts/CormorantGaramond-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face{
+    font-family: "Cormorant Garamond";
+    src: url("./fonts/CormorantGaramond-Medium.ttf") format("truetype");
+    font-weight: 500;
+}
+@font-face {
+    font-family: "Cormorant Garamond";
+    src: url("./fonts/CormorantGaramond-Bold.ttf") format("truetype");
+    font-weight: 700;
+
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/DMSans_18pt-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts//DMSans_18pt-Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+:root {
+  --main-color: #3b1a3a;
+  --secondary-color: #5c2e5a;
+  --light-purple-color: #32022f35;
+  --gold: #c9963a;
+  --mid-gold: #e8b96a;
+  --light-gold: #e8ba6a26;
+  --creme: #faf5ee;
+  --light-creme: #faf5ee94;
+  --deep-creme: #ede4d6;
+  --main-font: "Cormorant Garamond";
+  --content-font: "DM Sans";
+  --light-grey: #ccc;
+  --dim-grey : #aaa;
+  --white :#fff; 
+}
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    max-width: 100vw;
+    height: 100vh;
+    font-size: 14px;
+    overflow-x: hidden;
+}
+h1 {
+  font-size: 60px;
+  font-family: var(--main-font);
+}
+input, label, select{
+  display: block;
+  font-family: var(--content-font);
+}
+input, selectw{
+  outline: none;
+  padding: .9rem 0 ;
+  padding-left: .5rem;
+}
+p{
+  font-family: var(--content-font);
+  font-weight: 500;
+}
